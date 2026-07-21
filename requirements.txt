@@ -1,0 +1,6 @@
+torch
+diffusers
+transformers
+numpy
+safetensors
+accelerate
